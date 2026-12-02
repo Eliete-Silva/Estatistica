@@ -603,6 +603,7 @@
             <h4>5. Distribuição Binomial de Probabilidade #01</h4>
             <p>Prof. Murakami — Matemática Rapidola</p>
           </div>
+        
         </div>
 
         <div class="video-card" data-category="binomial">
@@ -611,3 +612,72 @@
           </div>
           <div class="video-info">
             <span class="video-tag">Binomial</span
+                                                <h4>7. Distribuição Binomial: Definição, Fórmula e Exercícios</h4>
+            <p>Aplicadas Descomplicadas</p>
+          </div>
+        </div>
+
+        <div class="video-card" data-category="poisson">
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/OIOtwRW-Mc8" title="Vídeo 8" allowfullscreen></iframe>
+          </div>
+          <div class="video-info">
+            <span class="video-tag">Poisson</span>
+            <h4>8. Distribuição de Poisson de Probabilidade</h4>
+            <p>Prof. Murakami — Matemática Rapidola</p>
+          </div>
+        </div>
+
+        <div class="video-card" data-category="poisson">
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/y2g-fzpmQkE" title="Vídeo 9" allowfullscreen></iframe>
+          </div>
+          <div class="video-info">
+            <span class="video-tag">Poisson</span>
+            <h4>9. Probabilidade Aula 19 — Distribuição de Poisson</h4>
+            <p>Professor Douglas Maioli</p>
+          </div>
+        </div>
+
+        <div class="video-card" data-category="normal">
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/CcIhlbN1U9Q" title="Vídeo 10" allowfullscreen></iframe>
+          </div>
+          <div class="video-info">
+            <span class="video-tag">Normal</span>
+            <h4>10. Distribuição Normal de Probabilidades</h4>
+            <p>Prof. Murakami — Matemática Rapidola</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Portal de Estudos de Estatística e Probabilidade
+  </footer>
+
+  <script>
+    function openTab(tabId, btn) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    function toggleBranch(headerEl) {
+      const body = headerEl.nextElementSibling;
+      body.classList.toggle('collapsed');
+    }
+
+    function filterVideos(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      document.querySelectorAll('.video-card').forEach(card => {
+        card.style.display = (category === 'todos' || card.dataset.category === category) ? 'flex' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
