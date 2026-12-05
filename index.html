@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Estatística & Probabilidade — Mapa Mental, Conteúdo e Videoaulas</title>
+  <title>Estatística e Probabilidade: Fundamentos, Fórmulas e Distribuições</title>
   <style>
     :root {
       --bg: #f1f5f9;
@@ -98,101 +98,6 @@
       padding-left: 0.75rem;
       margin-bottom: 1.25rem;
     }
-
-    /* MAPA MENTAL VISUAL SEPARADO */
-    .mindmap-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.5rem;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-    }
-
-    .mm-hint {
-      text-align: center;
-      font-size: 0.88rem;
-      color: var(--muted);
-      margin-bottom: 1.25rem;
-    }
-
-    .mm-center {
-      display: flex;
-      justify-content: center;
-      margin-bottom: 1.5rem;
-    }
-
-    .mm-root-node {
-      background: var(--primary);
-      color: #fff;
-      font-weight: 700;
-      font-size: 1.1rem;
-      padding: 0.9rem 1.8rem;
-      border-radius: 999px;
-      border: 4px solid #93c5fd;
-      box-shadow: 0 4px 12px rgba(30, 58, 138, 0.25);
-      text-align: center;
-    }
-
-    .mm-connector-line {
-      width: 3px;
-      height: 24px;
-      background: #94a3b8;
-      margin: -1.5rem auto 1.25rem auto;
-    }
-
-    .mm-tree {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .mm-node {
-      background: #f8fafc;
-      border: 2px solid var(--secondary);
-      border-radius: 12px;
-      padding: 1rem;
-      position: relative;
-    }
-
-    .mm-node.c2 { border-color: #0d9488; }
-    .mm-node.c3 { border-color: #d97706; }
-    .mm-node.c4 { border-color: #7c3aed; }
-    .mm-node.c5 { border-color: #dc2626; }
-
-    .mm-node-header {
-      font-weight: 700;
-      font-size: 1rem;
-      color: var(--primary);
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .mm-node-body {
-      margin-top: 0.75rem;
-      padding-top: 0.65rem;
-      border-top: 1px dashed var(--border);
-      font-size: 0.9rem;
-    }
-
-    .mm-node-body.collapsed {
-      display: none;
-    }
-
-    .mm-leaf {
-      background: #fff;
-      border-left: 3px solid var(--secondary);
-      padding: 0.4rem 0.65rem;
-      margin-bottom: 0.45rem;
-      border-radius: 4px;
-      box-shadow: 0 1px 2px rgba(0,0,0,0.04);
-    }
-
-    .mm-node.c2 .mm-leaf { border-left-color: #0d9488; }
-    .mm-node.c3 .mm-leaf { border-left-color: #d97706; }
-    .mm-node.c4 .mm-leaf { border-left-color: #7c3aed; }
-    .mm-node.c5 .mm-leaf { border-left-color: #dc2626; }
 
     /* CONTEÚDO ESCRITO */
     .cards-grid {
@@ -337,6 +242,145 @@
       color: var(--muted);
     }
 
+    /* MAPA MENTAL DETALHADO */
+    .mindmap-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .mm-controls {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .mm-ctrl-btn {
+      background: #e0e7ff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .mm-hint {
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .mm-center {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .mm-root-node {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 0.9rem 1.8rem;
+      border-radius: 999px;
+      border: 4px solid #93c5fd;
+      box-shadow: 0 4px 12px rgba(30, 58, 138, 0.25);
+      text-align: center;
+    }
+
+    .mm-connector-line {
+      width: 3px;
+      height: 24px;
+      background: #94a3b8;
+      margin: -1.5rem auto 1.25rem auto;
+    }
+
+    .mm-tree {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .mm-node {
+      background: #f8fafc;
+      border: 2px solid var(--secondary);
+      border-radius: 12px;
+      padding: 1.1rem;
+      position: relative;
+    }
+
+    .mm-node.c2 { border-color: #0d9488; }
+    .mm-node.c3 { border-color: #d97706; }
+    .mm-node.c4 { border-color: #7c3aed; }
+    .mm-node.c5 { border-color: #dc2626; }
+
+    .mm-node-header {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--primary);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .mm-node-body {
+      margin-top: 0.85rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--border);
+      font-size: 0.89rem;
+    }
+
+    .mm-node-body.collapsed {
+      display: none;
+    }
+
+    .mm-subtopic {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+      margin: 0.65rem 0 0.35rem 0;
+    }
+
+    .mm-subtopic:first-child {
+      margin-top: 0;
+    }
+
+    .mm-leaf {
+      background: #fff;
+      border-left: 3px solid var(--secondary);
+      padding: 0.5rem 0.7rem;
+      margin-bottom: 0.45rem;
+      border-radius: 5px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+    }
+
+    .mm-leaf.formula {
+      background: #eff6ff;
+      font-family: 'Cambria Math', 'Times New Roman', serif;
+      font-size: 0.96rem;
+      color: var(--primary);
+    }
+
+    .mm-leaf.example {
+      background: #fefce8;
+      border-left-color: #eab308;
+    }
+
+    .mm-node.c2 .mm-leaf { border-left-color: #0d9488; }
+    .mm-node.c3 .mm-leaf { border-left-color: #d97706; }
+    .mm-node.c4 .mm-leaf { border-left-color: #7c3aed; }
+    .mm-node.c5 .mm-leaf { border-left-color: #dc2626; }
+
     footer {
       text-align: center;
       padding: 1.75rem 1rem;
@@ -350,101 +394,20 @@
 <body>
 
   <header>
-    <h1>Estatística &amp; Probabilidade</h1>
-    <p>Escolha uma aba abaixo para acessar o Mapa Mental, o Conteúdo Escrito ou as 10 Videoaulas.</p>
+    <h1>Estatística e Probabilidade: Fundamentos, Fórmulas e Distribuições</h1>
+    <p>Escolha uma aba abaixo para acessar o Conteúdo Escrito, as 10 Videoaulas ou o Mapa Mental.</p>
   </header>
 
   <div class="main-tabs">
-    <button class="tab-btn active" onclick="openTab('tab-mapa', this)">1. Mapa Mental</button>
-    <button class="tab-btn" onclick="openTab('tab-conteudo', this)">2. Conteúdo Escrito</button>
-    <button class="tab-btn" onclick="openTab('tab-videos', this)">3. 10 Videoaulas</button>
+    <button type="button" class="tab-btn active" data-target="tab-conteudo" onclick="openTab('tab-conteudo', this)">1. Conteúdo Escrito</button>
+    <button type="button" class="tab-btn" data-target="tab-videos" onclick="openTab('tab-videos', this)">2. 10 Videoaulas</button>
+    <button type="button" class="tab-btn" data-target="tab-mapa" onclick="openTab('tab-mapa', this)">3. Mapa Mental</button>
   </div>
 
   <main>
-    <!-- ABA 1: MAPA MENTAL (EXCLUSIVO) -->
-    <section id="tab-mapa" class="tab-panel active">
-      <h2 class="panel-title">Mapa Mental — Estrutura dos Conteúdos</h2>
-      <div class="mindmap-box">
-        <p class="mm-hint">Toque no título de cada ramo para recolher ou expandir os tópicos.</p>
-        <div class="mm-center">
-          <div class="mm-root-node">PROBABILIDADE &amp; ESTATÍSTICA</div>
-        </div>
-        <div class="mm-connector-line"></div>
-
-        <div class="mm-tree">
-          <div class="mm-node c1">
-            <div class="mm-node-header" onclick="toggleBranch(this)">
-              <span>1. Probabilidade Básica</span>
-              <span>&#9662;</span>
-            </div>
-            <div class="mm-node-body">
-              <div class="mm-leaf"><strong>Fórmula:</strong> P(E) = n(E) / n(&Omega;)</div>
-              <div class="mm-leaf"><strong>Complementar (Negativa):</strong> P(&#274;) = 1 - P(E)</div>
-              <div class="mm-leaf"><strong>Regra do "E":</strong> Multiplica probabilidades</div>
-              <div class="mm-leaf"><strong>Regra do "OU":</strong> Soma probabilidades</div>
-              <div class="mm-leaf"><strong>Condicional:</strong> Sem reposição reduz o total</div>
-            </div>
-          </div>
-
-          <div class="mm-node c2">
-            <div class="mm-node-header" onclick="toggleBranch(this)">
-              <span>2. Variável Aleatória Discreta</span>
-              <span>&#9662;</span>
-            </div>
-            <div class="mm-node-body">
-              <div class="mm-leaf"><strong>Soma das chances:</strong> &Sigma; P(x) = 1</div>
-              <div class="mm-leaf"><strong>Esperança:</strong> E(x) = &Sigma; X &middot; P(x)</div>
-              <div class="mm-leaf"><strong>Variância:</strong> VAR(x) = E(x&sup2;) - [E(x)]&sup2;</div>
-              <div class="mm-leaf"><strong>Desvio-Padrão:</strong> &sigma;(x) = &radic;VAR(x)</div>
-              <div class="mm-leaf"><strong>Propriedades:</strong> E(aX&plusmn;b) = aE(X)&plusmn;b | VAR(aX&plusmn;b) = a&sup2;VAR(X)</div>
-            </div>
-          </div>
-
-          <div class="mm-node c3">
-            <div class="mm-node-header" onclick="toggleBranch(this)">
-              <span>3. Distribuição Binomial</span>
-              <span>&#9662;</span>
-            </div>
-            <div class="mm-node-body">
-              <div class="mm-leaf"><strong>Parâmetros:</strong> n tentativas, sucesso p, fracasso q = 1 - p</div>
-              <div class="mm-leaf"><strong>Fórmula:</strong> P(X=k) = C(n,k) &middot; p^k &middot; q^(n-k)</div>
-              <div class="mm-leaf"><strong>Média e Variância:</strong> E(X) = n&middot;p | VAR(X) = n&middot;p&middot;q</div>
-              <div class="mm-leaf"><strong>No mínimo k:</strong> 1 - P(X &lt; k)</div>
-            </div>
-          </div>
-
-          <div class="mm-node c4">
-            <div class="mm-node-header" onclick="toggleBranch(this)">
-              <span>4. Distribuição de Poisson</span>
-              <span>&#9662;</span>
-            </div>
-            <div class="mm-node-body">
-              <div class="mm-leaf"><strong>Parâmetro:</strong> Taxa média &lambda; por tempo ou espaço</div>
-              <div class="mm-leaf"><strong>Aproximação Binomial:</strong> n &ge; 50 e p &lt; 5% &rarr; &lambda; = n&middot;p</div>
-              <div class="mm-leaf"><strong>Fórmula:</strong> P(X=k) = (e^-&lambda; &middot; &lambda;^k) / k!</div>
-              <div class="mm-leaf"><strong>Média e Variância:</strong> E(X) = &lambda; e VAR(X) = &lambda;</div>
-            </div>
-          </div>
-
-          <div class="mm-node c5">
-            <div class="mm-node-header" onclick="toggleBranch(this)">
-              <span>5. Distribuição Normal</span>
-              <span>&#9662;</span>
-            </div>
-            <div class="mm-node-body">
-              <div class="mm-leaf"><strong>Curva:</strong> Simétrica em torno da média &mu;</div>
-              <div class="mm-leaf"><strong>Padronização:</strong> Z = (X - &mu;) / &sigma;</div>
-              <div class="mm-leaf"><strong>Entre -z1 e +z2:</strong> Tab(z1) + Tab(z2)</div>
-              <div class="mm-leaf"><strong>Acima de +z:</strong> 0,500000 - Tab(z)</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABA 2: CONTEÚDO ESCRITO (EXCLUSIVO) -->
-    <section id="tab-conteudo" class="tab-panel">
-      <h2 class="panel-title">Conteúdo Escrito e Guia de Fórmulas</h2>
+    <!-- ABA 1: CONTEÚDO ESCRITO -->
+    <section id="tab-conteudo" class="tab-panel active">
+      <h2 class="panel-title">Estatística e Probabilidade: Fundamentos, Fórmulas e Distribuições</h2>
       <div class="cards-grid">
         <div class="card">
           <h3>1. Probabilidade e Evento Complementar</h3>
@@ -537,16 +500,16 @@
       </table>
     </section>
 
-    <!-- ABA 3: 10 VIDEOAULAS (EXCLUSIVO) -->
+    <!-- ABA 2: 10 VIDEOAULAS -->
     <section id="tab-videos" class="tab-panel">
       <h2 class="panel-title">10 Videoaulas Selecionadas</h2>
 
       <div class="filter-bar">
-        <button class="filter-btn active" onclick="filterVideos('todos', this)">Todos (10)</button>
-        <button class="filter-btn" onclick="filterVideos('discreta', this)">Variável Discreta (4)</button>
-        <button class="filter-btn" onclick="filterVideos('binomial', this)">Binomial (3)</button>
-        <button class="filter-btn" onclick="filterVideos('poisson', this)">Poisson (2)</button>
-        <button class="filter-btn" onclick="filterVideos('normal', this)">Normal (1)</button>
+        <button type="button" class="filter-btn active" onclick="filterVideos('todos', this)">Todos (10)</button>
+        <button type="button" class="filter-btn" onclick="filterVideos('discreta', this)">Variável Discreta (4)</button>
+        <button type="button" class="filter-btn" onclick="filterVideos('binomial', this)">Binomial (3)</button>
+        <button type="button" class="filter-btn" onclick="filterVideos('poisson', this)">Poisson (2)</button>
+        <button type="button" class="filter-btn" onclick="filterVideos('normal', this)">Normal (1)</button>
       </div>
 
       <div class="videos-grid">
@@ -603,7 +566,6 @@
             <h4>5. Distribuição Binomial de Probabilidade #01</h4>
             <p>Prof. Murakami — Matemática Rapidola</p>
           </div>
-        
         </div>
 
         <div class="video-card" data-category="binomial">
@@ -611,8 +573,19 @@
             <iframe src="https://www.youtube.com/embed/gIEV5DG1AXw" title="Vídeo 6" allowfullscreen></iframe>
           </div>
           <div class="video-info">
-            <span class="video-tag">Binomial</span
-                                                <h4>7. Distribuição Binomial: Definição, Fórmula e Exercícios</h4>
+            <span class="video-tag">Binomial</span>
+            <h4>6. Lei Binomial de Probabilidade</h4>
+            <p>Equaciona Com Paulo Pereira</p>
+          </div>
+        </div>
+
+        <div class="video-card" data-category="binomial">
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/VDn6bw7fmI0" title="Vídeo 7" allowfullscreen></iframe>
+          </div>
+          <div class="video-info">
+            <span class="video-tag">Binomial</span>
+            <h4>7. Distribuição Binomial: Definição, Fórmula e Exercícios</h4>
             <p>Aplicadas Descomplicadas</p>
           </div>
         </div>
@@ -651,6 +624,142 @@
         </div>
       </div>
     </section>
+
+    <!-- ABA 3: MAPA MENTAL DETALHADO (POR ÚLTIMO) -->
+    <section id="tab-mapa" class="tab-panel">
+      <h2 class="panel-title">Mapa Mental Detalhado — Fórmulas, Regras e Passos de Resolução</h2>
+      <div class="mindmap-box">
+        <div class="mm-controls">
+          <button type="button" class="mm-ctrl-btn" onclick="toggleAllBranches(false)">Expandir Tudo</button>
+          <button type="button" class="mm-ctrl-btn" onclick="toggleAllBranches(true)">Recolher Tudo</button>
+        </div>
+        <p class="mm-hint">Toque no título de cada ramo para expandir ou recolher as fórmulas e o passo a passo de resolução.</p>
+        <div class="mm-center">
+          <div class="mm-root-node">PROBABILIDADE &amp; ESTATÍSTICA</div>
+        </div>
+        <div class="mm-connector-line"></div>
+
+        <div class="mm-tree">
+          <!-- RAMO 1 -->
+          <div class="mm-node c1">
+            <div class="mm-node-header" onclick="toggleBranch(this)">
+              <span>1. Probabilidade Básica e Condicional</span>
+              <span>&#9662;</span>
+            </div>
+            <div class="mm-node-body">
+            <div class="mm-subtopic">Fórmulas Principais</div>
+              <div class="mm-leaf formula">
+                <strong>Definição Clássica:</strong> P(E) = n(E) / n(&Omega;)<br />
+                <strong>Evento Complementar:</strong> P(&#274;) = 1 - P(E)<br />
+                <strong>União ("OU"):</strong> P(A &cup; B) = P(A) + P(B) - P(A &cap; B)<br />
+                <strong>Interseção ("E"):</strong> P(A &cap; B) = P(A) &middot; P(B | A)
+              </div>
+
+              <div class="mm-subtopic">Como Resolver Passo a Passo</div>
+              <div class="mm-leaf"><strong>1. Identifique o total n(&Omega;):</strong> conte todos os casos possíveis (ex.: total de pessoas na tabela ou bilhetes na rifa).</div>
+              <div class="mm-leaf"><strong>2. Traduza o conectivo:</strong> "OU" soma; "E" multiplica; "NÃO ocorrer" usa 1 - P(ocorrer).</div>
+              <div class="mm-leaf"><strong>3. Sem reposição (eventos dependentes):</strong> na 2ª retirada, subtraia 1 do numerador (se repetir) e 1 do denominador.</div>
+
+              <div class="mm-subtopic">Exemplo Rápido</div>
+              <div class="mm-leaf example"><strong>Rifa com 12 números, 3 comprados (2 prêmios):</strong><br />P(G1 &cap; G2) = (3/12) &middot; (2/11) = 6/132 = 1/22 (&approx; 4,55%).</div>
+            </div>
+          </div>
+
+          <!-- RAMO 2 -->
+          <div class="mm-node c2">
+            <div class="mm-node-header" onclick="toggleBranch(this)">
+              <span>2. Variável Aleatória Discreta</span>
+              <span>&#9662;</span>
+            </div>
+            <div class="mm-node-body">
+              <div class="mm-subtopic">Fórmulas Principais</div>
+              <div class="mm-leaf formula">
+                <strong>Condição de Existência:</strong> &Sigma; P(x) = 1<br />
+                <strong>Esperança (Média):</strong> E(X) = &Sigma; [x &middot; P(x)]<br />
+                <strong>Variância:</strong> VAR(X) = &Sigma; [x&sup2; &middot; P(x)] - [E(X)]&sup2;<br />
+                <strong>Desvio-Padrão:</strong> &sigma;(X) = &radic;VAR(X)
+              </div>
+
+              <div class="mm-subtopic">Propriedades de Transformação Linear</div>
+              <div class="mm-leaf formula">
+                E(aX &plusmn; b) = a &middot; E(X) &plusmn; b<br />
+                VAR(aX &plusmn; b) = a&sup2; &middot; VAR(X) <em>(a constante b some!)</em>
+              </div>
+
+              <div class="mm-subtopic">Como Resolver Passo a Passo</div>
+              <div class="mm-leaf"><strong>1. Monte as colunas auxiliares:</strong> calcule x &middot; P(x) e x&sup2; &middot; P(x) para cada linha da tabela.</div>
+              <div class="mm-leaf"><strong>2. Some as colunas:</strong> a soma de x &middot; P(x) dá E(X); subtraia [E(X)]&sup2; da soma de x&sup2; &middot; P(x) para achar VAR(X).</div>
+              <div class="mm-leaf example"><strong>Exemplo de propriedade:</strong> Se E(X)=1,3 e VAR(X)=0,41, então E(3X-4) = 3(1,3)-4 = -0,1 e VAR(6X) = 6&sup2;(0,41) = 14,76.</div>
+            </div>
+          </div>
+
+          <!-- RAMO 3 -->
+          <div class="mm-node c3">
+            <div class="mm-node-header" onclick="toggleBranch(this)">
+              <span>3. Distribuição Binomial — B(n, p)</span>
+              <span>&#9662;</span>
+            </div>
+            <div class="mm-node-body">
+              <div class="mm-subtopic">Fórmulas Principais</div>
+              <div class="mm-leaf formula">
+                <strong>Pontual:</strong> P(X = k) = C(n, k) &middot; p<sup>k</sup> &middot; q<sup>n-k</sup><br />
+                <strong>Combinação:</strong> C(n, k) = n! / [k! &middot; (n - k)!]<br />
+                <strong>Média e Variância:</strong> E(X) = n &middot; p &nbsp;|&nbsp; VAR(X) = n &middot; p &middot; q
+              </div>
+
+              <div class="mm-subtopic">Como Resolver Passo a Passo</div>
+              <div class="mm-leaf"><strong>1. Extraia n, p e q:</strong> n = total de tentativas; p = chance de sucesso (decimal); q = 1 - p.</div>
+              <div class="mm-leaf"><strong>2. "No máximo k" (X &le; k):</strong> some P(X=0) + P(X=1) + ... + P(X=k).</div>
+              <div class="mm-leaf"><strong>3. "No mínimo k" (X &ge; k) — Use Complemento:</strong><br />P(X &ge; k) = 1 - P(X &lt; k) = 1 - P(X &le; k - 1).</div>
+              <div class="mm-leaf example"><strong>Exemplo (n=8, p=0,30, q=0,70):</strong><br />P(X &le; 2) = P(0)+P(1)+P(2) = 0,551773.<br />Logo, P(X &ge; 3) = 1 - 0,551773 = 0,448227 (44,82%).</div>
+            </div>
+          </div>
+
+          <!-- RAMO 4 -->
+          <div class="mm-node c4">
+            <div class="mm-node-header" onclick="toggleBranch(this)">
+              <span>4. Distribuição de Poisson</span>
+              <span>&#9662;</span>
+            </div>
+            <div class="mm-node-body">
+              <div class="mm-subtopic">Fórmulas Principais</div>
+              <div class="mm-leaf formula">
+                <strong>Pontual:</strong> P(X = k) = (e<sup>-&lambda;</sup> &middot; &lambda;<sup>k</sup>) / k!<br />
+                <strong>Constante de Euler:</strong> e &approx; 2,7182818<br />
+                <strong>Média e Variância:</strong> E(X) = &lambda; &nbsp;|&nbsp; VAR(X) = &lambda;
+              </div>
+
+              <div class="mm-subtopic">Como Resolver Passo a Passo</div>
+              <div class="mm-leaf"><strong>1. Ajuste a taxa &lambda; ao intervalo pedido:</strong> se a média é 3 chamadas/hora e a pergunta pede em 2 horas, use &lambda; = 3 &times; 2 = 6.</div>
+              <div class="mm-leaf"><strong>2. Aproximação da Binomial:</strong> se n &ge; 50 e p &lt; 0,05, substitua a Binomial por Poisson fazendo &lambda; = n &middot; p.</div>
+              <div class="mm-leaf"><strong>3. "Pelo menos 1" (X &ge; 1):</strong> calcule sempre por 1 - P(X = 0) = 1 - e<sup>-&lambda;</sup>.</div>
+            </div>
+          </div>
+
+          <!-- RAMO 5 -->
+          <div class="mm-node c5">
+            <div class="mm-node-header" onclick="toggleBranch(this)">
+              <span>5. Distribuição Normal — N(&mu;, &sigma;&sup2;)</span>
+              <span>&#9662;</span>
+            </div>
+            <div class="mm-node-body">
+              <div class="mm-subtopic">Fórmulas Principais</div>
+              <div class="mm-leaf formula">
+                <strong>Padronização (Escore Z):</strong> Z = (X - &mu;) / &sigma;<br />
+                <strong>Valor inverso de X:</strong> X = &mu; + Z &middot; &sigma;<br />
+                <strong>Metade da curva:</strong> P(Z &ge; 0) = P(Z &le; 0) = 0,5000
+              </div>
+
+              <div class="mm-subtopic">Regras de Consulta na Tabela Z (0 até Z)</div>
+              <div class="mm-leaf"><strong>1. Atenção ao enunciado:</strong> se der a variância &sigma;&sup2;, tire a raiz quadrada (&sigma; = &radic;&sigma;&sup2;) antes de dividir.</div>
+              <div class="mm-leaf"><strong>2. Sinais opostos (-z1 &le; Z &le; +z2):</strong> SOMA as áreas: Tab(z1) + Tab(z2).</div>
+              <div class="mm-leaf"><strong>3. Mesmo lado (+z1 &le; Z &le; +z2):</strong> SUBTRAI as áreas: Tab(z2) - Tab(z1).</div>
+              <div class="mm-leaf"><strong>4. Cauda extrema (Z &ge; +z ou Z &le; -z):</strong> 0,5000 - Tab(z).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -659,25 +768,59 @@
 
   <script>
     function openTab(tabId, btn) {
-      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById(tabId).classList.add('active');
-      btn.classList.add('active');
+      document.querySelectorAll('.tab-panel').forEach(function (p) {
+        p.classList.remove('active');
+      });
+      document.querySelectorAll('.tab-btn').forEach(function (b) {
+        b.classList.remove('active');
+      });
+      var panel = document.getElementById(tabId);
+      if (panel) {
+        panel.classList.add('active');
+      }
+      if (btn) {
+        btn.classList.add('active');
+      }
     }
 
+    document.querySelectorAll('.tab-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var targetId = btn.getAttribute('data-target');
+        if (targetId) {
+          openTab(targetId, btn);
+        }
+      });
+    });
+
     function toggleBranch(headerEl) {
-      const body = headerEl.nextElementSibling;
-      body.classList.toggle('collapsed');
+      var body = headerEl.nextElementSibling;
+      if (body) {
+        body.classList.toggle('collapsed');
+      }
+    }
+
+    function toggleAllBranches(collapse) {
+      document.querySelectorAll('.mm-node-body').forEach(function (body) {
+        if (collapse) {
+          body.classList.add('collapsed');
+        } else {
+          body.classList.remove('collapsed');
+        }
+      });
     }
 
     function filterVideos(category, btn) {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      document.querySelectorAll('.video-card').forEach(card => {
+      document.querySelectorAll('.filter-btn').forEach(function (b) {
+        b.classList.remove('active');
+      });
+      if (btn) {
+        btn.classList.add('active');
+      }
+      document.querySelectorAll('.video-card').forEach(function (card) {
         card.style.display = (category === 'todos' || card.dataset.category === category) ? 'flex' : 'none';
       });
     }
   </script>
 </body>
+                                                                       
 </html>
