@@ -320,6 +320,9 @@
     .mm-node.c3 { border-color: #d97706; }
     .mm-node.c4 { border-color: #7c3aed; }
     .mm-node.c5 { border-color: #dc2626; }
+    .mm-node.c6 { border-color: #0284c7; }
+    .mm-node.c7 { border-color: #4f46e5; }
+    .mm-node.c8 { border-color: #059669; }
 
     .mm-node-header {
       font-weight: 700;
@@ -380,6 +383,9 @@
     .mm-node.c3 .mm-leaf { border-left-color: #d97706; }
     .mm-node.c4 .mm-leaf { border-left-color: #7c3aed; }
     .mm-node.c5 .mm-leaf { border-left-color: #dc2626; }
+    .mm-node.c6 .mm-leaf { border-left-color: #0284c7; }
+    .mm-node.c7 .mm-leaf { border-left-color: #4f46e5; }
+    .mm-node.c8 .mm-leaf { border-left-color: #059669; }
 
     footer {
       text-align: center;
@@ -410,17 +416,61 @@
       <h2 class="panel-title">Estatística e Probabilidade: Fundamentos, Fórmulas e Distribuições</h2>
       <div class="cards-grid">
         <div class="card">
-          <h3>1. Probabilidade e Evento Complementar</h3>
-          <p>Calcula a chance de um evento ocorrer dentro do espaço amostral <strong>&Omega;</strong>. Para perguntas na negativa ("não ocorrer"), utiliza-se o evento complementar:</p>
-          <div class="formula-box">P(E) = n(E) / n(&Omega;) &nbsp;|&nbsp; P(&#274;) = 1 - P(E)</div>
+          <h3>1. Distribuição de Frequências (Sturges) e Gráficos</h3>
+          <p>Organiza dados brutos em classes de amplitude constante a partir da regra de Sturges e de gráficos de frequência:</p>
+          <div class="formula-box">
+            k = 1 + 3,322 &middot; log<sub>10</sub>(n)<br />
+            A<sub>t</sub> = X<sub>max</sub> - X<sub>min</sub> &nbsp;|&nbsp; h &ge; A<sub>t</sub> / k
+          </div>
           <ul>
-            <li><strong>Regra do "E":</strong> eventos sucessivos multiplicam suas probabilidades.</li>
-            <li><strong>Regra do "OU":</strong> eventos disjuntos somam suas probabilidades.</li>
+            <li><strong>Ponto médio (x<sub>i</sub>):</strong> média dos limites de cada classe; <strong>f<sub>r</sub>%</strong> = (f<sub>i</sub> / n) &middot; 100.</li>
+            <li><strong>Histograma:</strong> barras contíguas com altura igual a f<sub>i</sub>.</li>
+            <li><strong>Polígono de frequências:</strong> linha ligando os pontos médios (x<sub>i</sub>, f<sub>i</sub>), fechando no eixo horizontal em zero.</li>
           </ul>
         </div>
 
         <div class="card">
-          <h3>2. Variável Aleatória Discreta</h3>
+          <h3>2. Média, Variância, Desvio-Padrão e CV</h3>
+          <p>Resume a localização central e a dispersão dos dados agrupados em classes ou amostras:</p>
+          <div class="formula-box">
+            x&#772; = (&Sigma; x<sub>i</sub> &middot; f<sub>i</sub>) / n<br />
+            s&sup2; = [ &Sigma; x<sub>i</sub>&sup2;f<sub>i</sub> - (&Sigma; x<sub>i</sub>f<sub>i</sub>)&sup2;/n ] / (n - 1)<br />
+            s = &radic;s&sup2; &nbsp;|&nbsp; CV = (s / x&#772;) &middot; 100%
+          </div>
+          <ul>
+            <li><strong>Variância amostral:</strong> divide-se por <code>n - 1</code>; o desvio-padrão <code>s</code> volta para a unidade original.</li>
+            <li><strong>Coeficiente de variação (CV):</strong> mede a dispersão relativa em porcentagem.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>3. Correlação e Regressão Linear Simples</h3>
+          <p>Avalia a relação linear entre duas variáveis (x e y) e ajusta uma reta de previsão:</p>
+          <div class="formula-box">
+            r = [n&Sigma;xy - (&Sigma;x)(&Sigma;y)] / &radic;{[n&Sigma;x&sup2; - (&Sigma;x)&sup2;][n&Sigma;y&sup2; - (&Sigma;y)&sup2;]}<br />
+            y&#770;(x) = a &middot; x + b &nbsp;|&nbsp; a = [n&Sigma;xy - (&Sigma;x)(&Sigma;y)] / [n&Sigma;x&sup2; - (&Sigma;x)&sup2;]
+          </div>
+          <ul>
+            <li><strong>Variável auxiliar:</strong> em séries anuais, centralizar <code>x<sub>i</sub> = x'<sub>i</sub> - ano_central</code> simplifica os cálculos (<code>b = y&#772; - a&middot;x&#772;</code>).</li>
+            <li><strong>Correlação (r):</strong> varia entre <code>-1</code> e <code>+1</code>; valores próximos de <code>1</code> indicam forte ajuste linear.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>4. Probabilidade Básica, Tabelas e Sorteio sem Reposição</h3>
+          <p>Calcula chances em espaços amostrais &Omega;, tabelas de contingência e eventos sucessivos sem reposição:</p>
+          <div class="formula-box">
+            P(E) = n(E) / n(&Omega;) &nbsp;|&nbsp; P(&#274;) = 1 - P(E)<br />
+            P(A &cap; B) = P(A) &middot; P(B | A)
+          </div>
+          <ul>
+            <li><strong>Tabela de contingência:</strong> "ou" soma totais de categorias disjuntas; "e" pega a interseção de linha e coluna.</li>
+            <li><strong>Sem reposição:</strong> na 2ª retirada, o total diminui em 1 e o número de casos favoráveis diminui em 1 se o 1º evento ocorreu.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>5. Variável Aleatória Discreta</h3>
           <p>Relaciona cada valor numérico possível <strong>x</strong> à sua probabilidade <strong>P(x)</strong> em tabela:</p>
           <div class="formula-box">
             E(x) = &Sigma; X &middot; P(x)<br />
@@ -428,24 +478,25 @@
             &sigma;(x) = &radic;VAR(x)
           </div>
           <ul>
-            <li><strong>Propriedade das constantes:</strong> na variância, constantes somadas/subtraídas desaparecem e o multiplicador é elevado ao quadrado: <code>VAR(aX + b) = a&sup2; &middot; VAR(X)</code>.</li>
+            <li><strong>Propriedade das constantes:</strong> <code>E(aX &plusmn; b) = a&middot;E(X) &plusmn; b</code> e <code>VAR(aX &plusmn; b) = a&sup2; &middot; VAR(X)</code> (constante somada/subtraída não altera a variância).</li>
           </ul>
         </div>
 
         <div class="card">
-          <h3>3. Distribuição Binomial — X : B(n, p)</h3>
+          <h3>6. Distribuição Binomial — X : B(n, p)</h3>
           <p>Usada quando há <strong>n</strong> repetições independentes com chance fixa de sucesso <strong>p</strong> e fracasso <strong>q = 1 - p</strong>:</p>
           <div class="formula-box">
             P(X = k) = C(n, k) &middot; p<sup>k</sup> &middot; q<sup>n-k</sup><br />
             E(X) = n &middot; p &nbsp;|&nbsp; VAR(X) = n &middot; p &middot; q
           </div>
           <ul>
-            <li>Na calculadora científica, <code>C(n, k)</code> é feito com a tecla <strong>nCr</strong>.</li>
+            <li><strong>No mínimo k (X &ge; k):</strong> usa-se o complemento <code>1 - P(X &lt; k) = 1 - P(X &le; k - 1)</code>.</li>
+            <li>Na calculadora científica, <code>C(n, k)</code> usa a tecla <strong>nCr</strong>.</li>
           </ul>
         </div>
 
         <div class="card">
-          <h3>4. Distribuição de Poisson</h3>
+          <h3>7. Distribuição de Poisson</h3>
           <p>Calcula a chance de ocorrerem <strong>k</strong> eventos em um intervalo contínuo dada uma média <strong>&lambda;</strong>:</p>
           <div class="formula-box">
             P(X = k) = (e<sup>-&lambda;</sup> &middot; &lambda;<sup>k</sup>) / k!<br />
@@ -457,7 +508,7 @@
         </div>
 
         <div class="card">
-          <h3>5. Distribuição Normal — X : N(&mu;, &sigma;&sup2;)</h3>
+          <h3>8. Distribuição Normal — X : N(&mu;, &sigma;&sup2;)</h3>
           <p>Distribuição contínua em formato de sino. Converte-se o valor <strong>X</strong> para o escore padrão <strong>Z</strong> antes de consultar a tabela:</p>
           <div class="formula-box">Z = (X - &mu;) / &sigma;</div>
           <ul>
@@ -466,16 +517,31 @@
         </div>
       </div>
 
-      <h3 style="color: var(--primary); margin-bottom: 0.75rem;">Tabela Rápida — Qual modelo escolher?</h3>
+      <h3 style="color: var(--primary); margin-bottom: 0.75rem;">Tabela Rápida — Qual modelo ou fórmula escolher?</h3>
       <table>
         <thead>
           <tr>
-            <th>Dados do Enunciado</th>
-            <th>Modelo</th>
-            <th>Fórmula</th>
+            <th>Dados / Situação do Enunciado</th>
+            <th>Tópico / Modelo</th>
+            <th>Fórmula Principal</th>
           </tr>
         </thead>
         <tbody>
+          <tr>
+            <td>Dados brutos em classes + média/dispersão</td>
+            <td>Sturges &amp; Medidas</td>
+            <td><code>k = 1 + 3,322&middot;log(n)</code> | <code>x&#772; = &Sigma;x<sub>i</sub>f<sub>i</sub>/n</code></td>
+          </tr>
+          <tr>
+            <td>Anos e quantidades + reta de previsão</td>
+            <td>Correlação e Regressão</td>
+            <td><code>r</code> e <code>y&#770;(x) = ax + b</code></td>
+          </tr>
+          <tr>
+            <td>Tabela cruzada ou sorteio sem reposição</td>
+            <td>Probabilidade / Contingência</td>
+            <td><code>P(E) = n(E)/n(&Omega;)</code> | <code>P(A&cap;B) = P(A)&middot;P(B|A)</code></td>
+          </tr>
           <tr>
             <td>Tabela de valores <em>x</em> e chances <em>P(x)</em></td>
             <td>Variável Discreta</td>
@@ -641,13 +707,75 @@
 
         <div class="mm-tree">
           <!-- RAMO 1 -->
-          <div class="mm-node c1">
+          <div class="mm-node c6">
             <div class="mm-node-header" onclick="toggleBranch(this)">
-              <span>1. Probabilidade Básica e Condicional</span>
+              <span>1. Frequências (Sturges) e Gráficos</span>
               <span>&#9662;</span>
             </div>
             <div class="mm-node-body">
-            <div class="mm-subtopic">Fórmulas Principais</div>
+              <div class="mm-subtopic">Fórmulas Principais</div>
+              <div class="mm-leaf formula">
+                <strong>Classes (Sturges):</strong> k = 1 + 3,322 &middot; log<sub>10</sub>(n)<br />
+                <strong>Amplitude Total:</strong> A<sub>t</sub> = X<sub>max</sub> - X<sub>min</sub><br />
+                <strong>Amplitude de Classe:</strong> h &ge; A<sub>t</sub> / k<br />
+                <strong>Ponto Médio:</strong> x<sub>i</sub> = (L<sub>inf</sub> + L<sub>sup</sub>) / 2
+              </div>
+              <div class="mm-subtopic">Como Resolver Passo a Passo</div>
+              <div class="mm-leaf"><strong>1. Calcule k e h:</strong> arredonde k conforme a regra de Sturges e escolha h conveniente para cobrir do menor ao maior valor.</div>
+              <div class="mm-leaf"><strong>2. Monte a tabela:</strong> conte f<sub>i</sub> em cada classe e calcule x<sub>i</sub>&middot;f<sub>i</sub> e x<sub>i</sub>&sup2;&middot;f<sub>i</sub>.</div>
+              <div class="mm-leaf"><strong>3. Gráficos:</strong> histograma usa barras encostadas (bases nas classes, alturas em f<sub>i</sub>); polígono liga os pontos médios (x<sub>i</sub>, f<sub>i</sub>).</div>
+            </div>
+          </div>
+
+          <!-- RAMO 2 -->
+          <div class="mm-node c7">
+            <div class="mm-node-header" onclick="toggleBranch(this)">
+              <span>2. Média, Variância, DP e CV</span>
+              <span>&#9662;</span>
+            </div>
+            <div class="mm-node-body">
+              <div class="mm-subtopic">Fórmulas Principais</div>
+              <div class="mm-leaf formula">
+                <strong>Média:</strong> x&#772; = (&Sigma; x<sub>i</sub> &middot; f<sub>i</sub>) / n<br />
+                <strong>Variância Amostral:</strong> s&sup2; = [&Sigma; x<sub>i</sub>&sup2;f<sub>i</sub> - (&Sigma; x<sub>i</sub>f<sub>i</sub>)&sup2;/n] / (n - 1)<br />
+                <strong>Desvio-Padrão:</strong> s = &radic;s&sup2;<br />
+                <strong>Coeficiente de Variação:</strong> CV = (s / x&#772;) &middot; 100%
+              </div>
+              <div class="mm-subtopic">Como Resolver Passo a Passo</div>
+              <div class="mm-leaf"><strong>1. Calcule a média x&#772;:</strong> divida a soma de x<sub>i</sub>&middot;f<sub>i</sub> pelo tamanho da amostra n.</div>
+              <div class="mm-leaf"><strong>2. Calcule s&sup2; e s:</strong> aplique a fórmula da variância sobre n - 1 e tire a raiz quadrada para obter s.</div>
+              <div class="mm-leaf"><strong>3. Calcule CV:</strong> divida o desvio-padrão pela média e multiplique por 100%.</div>
+            </div>
+          </div>
+
+          <!-- RAMO 3 -->
+          <div class="mm-node c8">
+            <div class="mm-node-header" onclick="toggleBranch(this)">
+              <span>3. Correlação e Regressão Linear</span>
+              <span>&#9662;</span>
+            </div>
+            <div class="mm-node-body">
+              <div class="mm-subtopic">Fórmulas Principais</div>
+              <div class="mm-leaf formula">
+                <strong>Correlação (r):</strong> [n&Sigma;xy - (&Sigma;x)(&Sigma;y)] / &radic;{[n&Sigma;x&sup2; - (&Sigma;x)&sup2;][n&Sigma;y&sup2; - (&Sigma;y)&sup2;]}<br />
+                <strong>Coeficiente a:</strong> [n&Sigma;xy - (&Sigma;x)(&Sigma;y)] / [n&Sigma;x&sup2; - (&Sigma;x)&sup2;]<br />
+                <strong>Coeficiente b e Reta:</strong> b = y&#772; - a&middot;x&#772; &nbsp;|&nbsp; y&#770;(x) = ax + b
+              </div>
+              <div class="mm-subtopic">Como Resolver Passo a Passo</div>
+              <div class="mm-leaf"><strong>1. Variável auxiliar:</strong> use x<sub>i</sub> = x'<sub>i</sub> - ano_central (ex.: x'<sub>i</sub> - 1984) para reduzir os números.</div>
+              <div class="mm-leaf"><strong>2. Monte &Sigma;x, &Sigma;y, &Sigma;x&sup2;, &Sigma;y&sup2; e &Sigma;xy:</strong> calcule r e os parâmetros a e b.</div>
+              <div class="mm-leaf example"><strong>3. Previsão fora da amostra:</strong> converta o ano pedido para x (ex.: 1979 - 1984 = -5) e substitua em y&#770;(x).</div>
+            </div>
+          </div>
+
+          <!-- RAMO 4 -->
+          <div class="mm-node c1">
+            <div class="mm-node-header" onclick="toggleBranch(this)">
+              <span>4. Probabilidade Básica e Condicional</span>
+              <span>&#9662;</span>
+            </div>
+            <div class="mm-node-body">
+              <div class="mm-subtopic">Fórmulas Principais</div>
               <div class="mm-leaf formula">
                 <strong>Definição Clássica:</strong> P(E) = n(E) / n(&Omega;)<br />
                 <strong>Evento Complementar:</strong> P(&#274;) = 1 - P(E)<br />
@@ -665,10 +793,10 @@
             </div>
           </div>
 
-          <!-- RAMO 2 -->
+          <!-- RAMO 5 -->
           <div class="mm-node c2">
             <div class="mm-node-header" onclick="toggleBranch(this)">
-              <span>2. Variável Aleatória Discreta</span>
+              <span>5. Variável Aleatória Discreta</span>
               <span>&#9662;</span>
             </div>
             <div class="mm-node-body">
@@ -693,10 +821,10 @@
             </div>
           </div>
 
-          <!-- RAMO 3 -->
+          <!-- RAMO 6 -->
           <div class="mm-node c3">
             <div class="mm-node-header" onclick="toggleBranch(this)">
-              <span>3. Distribuição Binomial — B(n, p)</span>
+              <span>6. Distribuição Binomial — B(n, p)</span>
               <span>&#9662;</span>
             </div>
             <div class="mm-node-body">
@@ -715,10 +843,10 @@
             </div>
           </div>
 
-          <!-- RAMO 4 -->
+          <!-- RAMO 7 -->
           <div class="mm-node c4">
             <div class="mm-node-header" onclick="toggleBranch(this)">
-              <span>4. Distribuição de Poisson</span>
+              <span>7. Distribuição de Poisson</span>
               <span>&#9662;</span>
             </div>
             <div class="mm-node-body">
@@ -736,10 +864,10 @@
             </div>
           </div>
 
-          <!-- RAMO 5 -->
+          <!-- RAMO 8 -->
           <div class="mm-node c5">
             <div class="mm-node-header" onclick="toggleBranch(this)">
-              <span>5. Distribuição Normal — N(&mu;, &sigma;&sup2;)</span>
+              <span>8. Distribuição Normal — N(&mu;, &sigma;&sup2;)</span>
               <span>&#9662;</span>
             </div>
             <div class="mm-node-body">
@@ -822,5 +950,4 @@
     }
   </script>
 </body>
-                                                                       
 </html>
